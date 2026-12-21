@@ -14,6 +14,9 @@
     "owner": "node --env-file-if-exists=.env.local owner/server.js"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.0.0"
+    "@neondatabase/serverless": "^1.0.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "jose": "^6.3.1"
   }
 }
