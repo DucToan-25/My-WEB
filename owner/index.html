@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị portfolio</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><h1>Quản trị portfolio</h1><p>Bảng điều khiển của chủ website</p></header>
+<p id="notice" role="status"></p>
+<section><h2>Thống kê 30 ngày</h2><div class="metrics"><article><small>Lượt xem trang chủ</small><strong id="total">—</strong></article>
+<article><small>Thư chưa đọc trong 200 thư gần nhất</small><strong id="unread">—</strong></article></div>
+<div id="chart" class="chart" aria-label="Lượt xem theo ngày"></div><p>Số lượt tải trang, theo ngày UTC.</p></section>
+<section><h2>Dự án</h2><div id="projects"></div><h3 id="formTitle">Thêm dự án</h3>
+<form id="projectForm"><input type="hidden" name="slug">
+<label>Tên dự án<input name="title" required maxlength="120"></label>
+<label>Danh mục<input name="category" required maxlength="80"></label>
+<label>Mô tả<textarea name="description" required maxlength="2000" rows="4"></textarea></label>
+<label>Trạng thái<input name="status" required maxlength="80"></label>
+<label>Thẻ, cách nhau bằng dấu phẩy<input name="tags" maxlength="300"></label>
+<label>Đường dẫn ảnh<input name="image" value="/image/project.jpg" maxlength="500"></label>
+<div><button type="submit">Lưu dự án</button> <button type="button" id="reset">Tạo mới</button></div></form></section>
+<section><h2>Hộp thư</h2><div id="inbox"></div></section>
+</main><script src="/app.js"></script></body></html>

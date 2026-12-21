@@ -1,0 +1,11 @@
+* { box-sizing: border-box; } body { margin: 0; background: #101421; color: #eef0ff; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 980px; margin: auto; padding: 24px; } section { background: #1b2132; border: 1px solid #343d57; border-radius: 16px; padding: 22px; margin: 20px 0; }
+h1, h2, h3, p { margin: 0 0 12px; } .metrics { display: flex; flex-wrap: wrap; gap: 12px; }
+article { padding: 12px; background: #242c40; border-radius: 10px; } .metrics article { flex: 1; min-width: 160px; }
+strong { display: block; font-size: 26px; } form, label { display: grid; gap: 8px; } form { gap: 14px; }
+input, textarea, button { font: inherit; border-radius: 8px; padding: 10px; } input, textarea { width: 100%; border: 1px solid #66718c; background: #101421; color: inherit; }
+button { border: 0; background: #655ce0; color: white; cursor: pointer; } button:disabled { opacity: .6; }
+.item { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 1px solid #343d57; padding: 12px 0; }
+.mail { padding: 14px 0; border-bottom: 1px solid #343d57; overflow-wrap: anywhere; } .mail p { white-space: pre-wrap; }
+.chart { height: 120px; display: flex; align-items: end; gap: 4px; margin: 16px 0; } .bar { flex: 1; background: #827afa; min-height: 2px; border-radius: 4px 4px 0 0; }
+#notice { color: #bcb8ff; } small { color: #bfc7dd; }

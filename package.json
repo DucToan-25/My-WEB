@@ -10,7 +10,8 @@
     "dev": "node scripts/dev.js",
     "db:setup": "node --env-file-if-exists=.env.local scripts/setup-db.js",
     "test": "node --test tests/*.test.js",
-    "build": "node scripts/build.js"
+    "build": "node scripts/build.js",
+    "owner": "node --env-file-if-exists=.env.local owner/server.js"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.0"
