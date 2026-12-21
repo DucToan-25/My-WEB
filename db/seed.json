@@ -1,0 +1,29 @@
+{
+  "projects": [
+    { "slug": "ai-weather", "title": "AI Weather Forecast", "category": "AI / WEB", "description": "Website dự báo thời tiết sử dụng API và các tính năng AI.", "tags": ["HTML", "CSS", "JavaScript", "API"], "image": "/image/project.jpg", "status": "Đang phát triển" },
+    { "slug": "web-hoc-tap", "title": "Web Học Tập", "category": "EDUCATION", "description": "Nền tảng hỗ trợ học tập dành cho học sinh, sinh viên Việt Nam.", "tags": ["Java", "Python", "AI"], "image": "/image/project.jpg", "status": "Đang cập nhật" },
+    { "slug": "mental-health", "title": "Mental Health & Soft Skills", "category": "AI / COMMUNITY", "description": "Ý tưởng nền tảng hỗ trợ tinh thần, kỹ năng mềm và cộng đồng.", "tags": ["AI", "Python", "Community"], "image": "/image/project.jpg", "status": "Ý tưởng" },
+    { "slug": "web-ban-giay", "title": "Website Bán Giày", "category": "FRONTEND", "description": "Website bán giày được xây dựng để thực hành HTML, CSS và JavaScript.", "tags": ["HTML", "CSS", "JavaScript"], "image": "/image/project.jpg", "status": "Dự án thực hành" }
+  ],
+  "skills": [
+    { "name": "C++", "description": "Lập trình cơ bản, OOP, cấu trúc dữ liệu và thuật toán.", "level": 45, "label": "C++" },
+    { "name": "JavaScript", "description": "DOM, tương tác website, animation và API.", "level": 0, "label": "JS" },
+    { "name": "HTML & CSS", "description": "Xây dựng giao diện website responsive.", "level": 10, "label": "HTML" },
+    { "name": "Git & GitHub", "description": "Quản lý source code và triển khai website.", "level": 10, "label": "GH" }
+  ],
+  "journey": [
+    { "id": "start", "period": "2025", "title": "Bắt đầu học IT", "description": "Bắt đầu hành trình với ngành Công nghệ Thông tin tại Đại học Thủy Lợi." },
+    { "id": "learning", "period": "Đang học", "title": "Xây dựng nền tảng lập trình", "description": "Học C++, Java, Python, HTML, CSS, JavaScript và Git." },
+    { "id": "projects", "period": "Hiện tại", "title": "Xây dựng dự án cá nhân", "description": "Tạo các website và project nhỏ để biến kiến thức thành sản phẩm thực tế." },
+    { "id": "future", "period": "Tương lai", "title": "Trở thành Developer", "description": "Phát triển kỹ năng chuyên môn, xây dựng sản phẩm và làm việc trong ngành IT." }
+  ],
+  "faq": [
+    { "id": "about", "keywords": ["giới thiệu", "Đức Toàn", "Toàn là ai", "bản thân"], "answer": "Đức Toàn là sinh viên Công nghệ thông tin, quan tâm đến phát triển web và AI.", "follow": ["Toàn đang học gì?", "Có những dự án nào?"] },
+    { "id": "study", "keywords": ["đang học", "đại học", "trường", "ngành học"], "answer": "Toàn theo học Công nghệ Thông tin tại Đại học Thủy Lợi và đang xây dựng nền tảng lập trình, web và AI.", "follow": ["Kỹ năng của Toàn"] },
+    { "id": "projects", "keywords": ["dự án", "project", "sản phẩm"], "answer": "Portfolio giới thiệu AI Weather Forecast, Web Học Tập, Mental Health & Soft Skills và Website Bán Giày. Xem mục Dự án để biết thêm.", "follow": ["Kỹ năng của Toàn", "Liên hệ thế nào?"] },
+    { "id": "skills", "keywords": ["kỹ năng", "ngôn ngữ", "lập trình"], "answer": "Toàn đang học C++, JavaScript, HTML, CSS và Git/GitHub, đồng thời quan tâm Java, Python và AI.", "follow": ["Có những dự án nào?"] },
+    { "id": "contact", "keywords": ["liên hệ", "email", "gmail", "facebook"], "answer": "Bạn có thể mở mục Liên hệ trên website để gửi lời nhắn hoặc xem các kênh kết nối.", "follow": ["Giới thiệu về Toàn"] },
+    { "id": "bot", "keywords": ["chatbot", "chatgpt", "AI thật"], "answer": "ĐT AI tra cứu câu trả lời theo từ khóa trong cơ sở dữ liệu của portfolio.", "follow": ["Tôi có thể hỏi gì?"] },
+    { "id": "help", "keywords": ["hỏi gì", "hướng dẫn", "giúp"], "answer": "Bạn có thể hỏi về Đức Toàn, việc học, kỹ năng, dự án hoặc liên hệ.", "follow": ["Giới thiệu về Toàn", "Có những dự án nào?", "Liên hệ thế nào?"] }
+  ]
+}

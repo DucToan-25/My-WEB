@@ -1,0 +1,10 @@
+.message-page { max-width: 560px; margin: 6vh auto; padding: 28px; border: 1px solid #555; border-radius: 20px; }
+.message-page h1 { margin: 20px 0 10px; }
+.message-page p { line-height: 1.6; }
+.message-page form { display: grid; gap: 16px; margin: 24px 0; }
+.message-page label { display: grid; gap: 6px; }
+.message-page input, .message-page textarea { width: 100%; box-sizing: border-box; border: 1px solid #777; border-radius: 8px; padding: 12px; font: inherit; color: #171717; background: white; }
+.message-page button { padding: 12px; border: 0; border-radius: 8px; background: #635bdb; color: white; font: inherit; cursor: pointer; }
+.message-page button:disabled { opacity: .65; }
+.message-page a { color: #918bff; }
+@media (max-width: 620px) { .message-page { margin: 12px; padding: 20px; } }

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gửi lời nhắn | Đức Toàn</title>
+  <link rel="stylesheet" href="/css/main.css"><link rel="stylesheet" href="/css/contact-form.css">
+</head>
+<body>
+  <main class="message-page">
+    <a href="/index.html#contact">← Quay lại trang chủ</a>
+    <h1>Gửi lời nhắn</h1>
+    <p>Thông tin bạn nhập sẽ được lưu để Đức Toàn có thể phản hồi.</p>
+    <form id="contactForm">
+      <label>Họ tên <input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+      <label>Lời nhắn <textarea name="message" required maxlength="4000" rows="6"></textarea></label>
+      <button type="submit">Gửi lời nhắn</button>
+      <p id="contactResult" role="status" aria-live="polite"></p>
+    </form>
+    <a href="/view/email.html">Xem địa chỉ email</a>
+  </main>
+  <script src="/js/contact-form.js"></script>
+</body>
+</html>
