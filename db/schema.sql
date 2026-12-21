@@ -35,3 +35,12 @@ CREATE TABLE IF NOT EXISTS contact_messages (
   message text NOT NULL,
   created_at timestamptz NOT NULL DEFAULT now()
 );
+CREATE TABLE IF NOT EXISTS page_views (
+  day date PRIMARY KEY,
+  views bigint NOT NULL DEFAULT 0
+);
+ALTER TABLE contact_messages ADD COLUMN IF NOT EXISTS read_at timestamptz;
+CREATE TABLE IF NOT EXISTS ai_usage (
+  day date PRIMARY KEY,
+  calls integer NOT NULL DEFAULT 0
+);
