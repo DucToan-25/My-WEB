@@ -1,6 +1,10 @@
 import { cp, mkdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
+if (process.env.VERCEL_ENV === 'production' && process.env.DATABASE_URL) {
+  await import('./setup-db.js');
+}
+
 const root = new URL('../', import.meta.url);
 const output = new URL('../dist/', import.meta.url);
 await rm(output, { recursive: true, force: true });

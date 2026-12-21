@@ -26,3 +26,5 @@ Các bảng `projects`, `skills`, `journey` và `faq` điều khiển nội dung
 API gồm `GET /api/portfolio`, `GET /api/project?slug=...`, `POST /api/chat` với trường `question` và `POST /api/contact` với `name`, `email`, `message`. Chatbot tra cứu từ khóa trong bảng `faq` và chưa kết nối mô hình ngôn ngữ. Khi API nội dung không hoạt động, trang chủ giữ nội dung HTML ban đầu.
 
 Trang `yeu/love.html` được giữ nguyên như một trang tĩnh riêng.
+
+Trên Vercel, build production tự tạo bảng và bổ sung dữ liệu ban đầu khi có DATABASE_URL.
