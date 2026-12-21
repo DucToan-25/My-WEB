@@ -5,7 +5,24 @@ import { fileURLToPath } from 'node:url';
 import { handle } from '../lib/handler.js';
 import { login } from '../api/admin/login.js';
 import { logout } from '../api/admin/logout.js';
+import { getData } from '../api/admin/data.js';
+import { saveProject } from '../api/admin/project.js';
+import { markRead } from '../api/admin/read.js';
 import middleware from '../middleware.js';
+
+const adminApi = {
+  '/api/admin/login': login,
+  '/api/admin/logout': logout,
+  '/api/admin/data': getData,
+  '/api/admin/project': saveProject,
+  '/api/admin/read': markRead
+};
+const adminFiles = {
+  '/admin': 'admin/index.html',
+  '/admin/login': 'admin/login/index.html',
+  '/admin/app.js': 'admin/app.js',
+  '/admin/style.css': 'admin/style.css'
+};
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg' };
@@ -19,11 +36,8 @@ createServer(async (req, res) => {
       const request = new Request(url, { method: req.method, headers: req.headers,
         ...(req.method !== 'GET' && req.method !== 'HEAD' ? { body: Buffer.concat(chunks) } : {}) });
       const cleanPath = url.pathname.replace(/\/$/, '');
-      const response = cleanPath === '/api/admin/login'
-        ? await login(request)
-        : cleanPath === '/api/admin/logout'
-          ? await logout(request)
-          : await handle(request);
+      const adminHandler = adminApi[cleanPath];
+      const response = adminHandler ? await adminHandler(request) : await handle(request);
       res.writeHead(response.status, Object.fromEntries(response.headers));
       res.end(Buffer.from(await response.arrayBuffer()));
       return;
@@ -36,9 +50,9 @@ createServer(async (req, res) => {
         return;
       }
       const cleanAdmin = url.pathname.replace(/\/+$/, '');
-      const adminFile = cleanAdmin === '/admin/login' ? 'admin/login/index.html' : cleanAdmin === '/admin' ? 'admin/index.html' : null;
+      const adminFile = adminFiles[cleanAdmin];
       if (!adminFile) throw new Error('not found');
-      res.writeHead(200, { 'Content-Type': types['.html'] });
+      res.writeHead(200, { 'Content-Type': types[extname(adminFile)] });
       res.end(await readFile(resolve(root, adminFile)));
       return;
     }
