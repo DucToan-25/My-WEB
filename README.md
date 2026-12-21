@@ -33,7 +33,7 @@ Trên Vercel, build production tự tạo bảng và bổ sung dữ liệu ban �
 
 Chạy `npm run owner` để mở bảng quản trị cục bộ tại http://localhost:3100. Đặt `DATABASE_URL` của Neon trong `.env.local` trước khi chạy. Bảng quản trị hiển thị lượt tải trang chủ trong 30 ngày, cho phép thêm và sửa dự án, xem 200 lời nhắn gần nhất và đánh dấu đã đọc. Trang quản trị chạy trên máy chủ của bạn và không được xuất ra thư mục dist.
 
-Trên Vercel, đặt `OPENAI_API_KEY` và tùy chọn `OPENAI_MODEL` để chatbot dùng OpenAI Responses API. Khi chưa có khóa hoặc khi mô hình không trả lời, chatbot tra cứu FAQ. Câu hỏi được gửi đến OpenAI khi tích hợp bật.
+Trên Vercel, đặt `GEMINI_API_KEY` và tùy chọn `GEMINI_MODEL` để chatbot dùng Google Gemini API. Khi chưa có khóa hoặc khi mô hình không trả lời, chatbot tra cứu FAQ. Câu hỏi được gửi đến Google Gemini khi tích hợp bật.
 
 Để nhận email qua Resend, đặt `RESEND_API_KEY`, `NOTIFICATION_EMAIL` và `NOTIFICATION_FROM` trong Vercel. Địa chỉ gửi cần được Resend chấp nhận. Lời nhắn vẫn được lưu khi gửi thông báo thất bại. Triển khai lại sau khi thay đổi biến môi trường.
 
